@@ -7,7 +7,7 @@
 ---
 
 ### 🌸 About Me
-
+[![XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/aaa-aashna/badge.svg)](https://hub.xerj.org/contributors/aaa-aashna)
 * 🎓 IT Undergraduate
 * 🔐 Exploring Cybersecurity, Cloud & Distributed Systems
 * ⚙️ Learning Go, Kubernetes & Backend Development
