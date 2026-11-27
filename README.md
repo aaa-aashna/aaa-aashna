@@ -24,11 +24,7 @@
 * Open Source Contributions
 * Security & Infrastructure Engineering
 
----
 
-> 🍵 *Fun fact:* I'm most productive with lo-fi beats and coffee
-
----
 
 ### 🌼 Let’s Connect!
 
