@@ -8,16 +8,16 @@
 
 ### 🌸 About Me
 [![XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/aaa-aashna/badge.svg)](https://hub.xerj.org/contributors/aaa-aashna)
-* 🎓 IT Undergraduate
-* 🔐 Exploring Cybersecurity, Cloud & Distributed Systems
-* ⚙️ Learning Go, Kubernetes & Backend Development
-* 🌱 Contributing to Open Source projects like Kyverno
-* 🧠 Interested in infrastructure, developer tooling & OSS
-* 🎨 Loves journaling & building projects
+* IT Undergraduate
+* Exploring Cybersecurity, Cloud & Distributed Systems
+* Learning Go, Kubernetes & Backend Development
+* Contributing to Open Source projects like Kyverno
+* Interested in infrastructure, developer tooling & OSS
+* Loves journaling & building projects
 
 ---
 
-### 🚀 Currently Exploring
+### Currently Exploring
 
 * Cloud Native Ecosystem
 * Kubernetes & Go
